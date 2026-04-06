@@ -1,0 +1,7 @@
+streamlit==1.56.0
+pandas==3.0.2
+numpy==2.4.4
+requests==2.33.1
+certifi==2026.2.25
+matplotlib>=3.9,<4
+plotly>=6,<7
